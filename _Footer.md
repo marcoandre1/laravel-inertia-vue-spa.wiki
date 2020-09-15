@@ -1,0 +1,1 @@
+laravel-inertia-vue-spa &copy 2020
