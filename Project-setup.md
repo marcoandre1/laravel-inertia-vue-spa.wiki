@@ -46,6 +46,8 @@ DB_PASSWORD=secret
 C:\Users\user_name\code\laravel-inertia-vue-spa> vagrant up
 ```
 
+- Your application is now available at `http://homestead.test`!
+
 If you need to execute additional steps, it's better to `ssh` in the machine:
 
 ```console
