@@ -18,6 +18,8 @@ C:\Users\user_name\code> cd laravel-inertia-vue-spa
 C:\Users\user_name\code\laravel-inertia-vue-spa> composer require laravel/homestead --dev
 C:\Users\user_name\code\laravel-inertia-vue-spa> composer require inertiajs/inertia-laravel
 C:\Users\user_name\code\laravel-inertia-vue-spa> vendor\\bin\\homestead make
+C:\Users\user_name\code\laravel-inertia-vue-spa> npm install
+C:\Users\user_name\code\laravel-inertia-vue-spa> npm run dev
 ```
 
 ## Connecting to databases
