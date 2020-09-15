@@ -10,7 +10,7 @@ C:\Users\user_name> vagrant box add laravel/homestead
 
 - Download [Composer](https://getcomposer.org/)
 
-- Vagrant works better when installed per project. Be sure to use a **terminal with admin rights** in windows 10 (you should use a terminal with admin rights initially when running `npm install` & `npm run dev` to avoid errors):
+- Vagrant works better when installed per project. Be sure to use a **terminal with admin rights** in windows 10 _(you should use a terminal with admin rights initially when running `npm install` & `npm run dev` to avoid errors)_:
 
 ```console
 C:\Users\user_name\code> composer create-project --prefer-dist laravel/laravel laravel-inertia-vue-spa
