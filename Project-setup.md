@@ -1,0 +1,54 @@
+- The first step is to install correctly Laravel on your computer. I will be using [Laravel homestead](https://laravel.com/docs/8.x/homestead). If you have any question or something is missing, you should always refer to the [Laravel documentation](https://laravel.com/docs/8.x).
+
+- As of September 2020, you should install [virtual box](https://www.virtualbox.org/wiki/Downloads) and [vagrant](https://www.vagrantup.com/downloads.html).
+
+- Add the `laravel/homestead` box to Vagrant
+
+```console
+C:\Users\user_name> vagrant box add laravel/homestead
+```
+
+- Download [Composer](https://getcomposer.org/)
+
+- Vagrant works better when installed per project. Be sure to use a **terminal with admin rights** in windows 10 (you should use a terminal with admin rights initially when running `npm install` & `npm run dev` to avoid errors):
+
+```console
+C:\Users\user_name\code> composer create-project --prefer-dist laravel/laravel laravel-inertia-vue-spa
+C:\Users\user_name\code> cd laravel-inertia-vue-spa
+C:\Users\user_name\code\laravel-inertia-vue-spa> composer require laravel/homestead --dev
+C:\Users\user_name\code\laravel-inertia-vue-spa> composer require inertiajs/inertia-laravel
+C:\Users\user_name\code\laravel-inertia-vue-spa> vendor\\bin\\homestead make
+```
+
+## Connecting to databases
+A `homestead database` is configured for both MySQL and PostgreSQL out of the box. To connect to your MySQL or PostgreSQL database from your host machine's database client, you should connect to `127.0.0.1` and port `33060` (MySQL) or `54320` (PostgreSQL). The username and password for both databases is `homestead / secret`.
+
+> You should only use these non-standard ports when connecting to the databases from your host machine. You will use the default 3306 and 5432 ports in your Laravel database configuration file since Laravel is running _within_ the virtual machine.
+
+- For more info, see [homestead documentation](https://laravel.com/docs/7.x/homestead#connecting-to-databases)
+
+- Open the project and modify the `.env` file to point to the right database:
+
+```
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=homestead
+DB_USERNAME=homestead
+DB_PASSWORD=secret
+```
+
+- Start the vagrant machine:
+
+```console
+C:\Users\user_name\code\laravel-inertia-vue-spa> vagrant up
+```
+
+If you need to execte additional steps, it's better to `ssh` in the machine:
+
+```console
+C:\Users\user_name\code\laravel-inertia-vue-spa> vagrant ssh
+vagrant@meeting-api:~$ cd code
+vagrant@meeting-api:~/code$ php artisan migrate
+```
+
