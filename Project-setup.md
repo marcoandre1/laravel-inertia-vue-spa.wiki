@@ -46,7 +46,7 @@ DB_PASSWORD=secret
 C:\Users\user_name\code\laravel-inertia-vue-spa> vagrant up
 ```
 
-If you need to execte additional steps, it's better to `ssh` in the machine:
+If you need to execute additional steps, it's better to `ssh` in the machine:
 
 ```console
 C:\Users\user_name\code\laravel-inertia-vue-spa> vagrant ssh
