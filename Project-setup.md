@@ -31,7 +31,7 @@ C:\Users\user_name\code\laravel-inertia-vue-spa> npm install vue --save-dev
 - Install the Inertia client-side adapters using NPM:
 
 ```console
-C:\Users\user_name\code\laravel-inertia-vue-spa> npm install @inertiajs/inertia @inertiajs/inertia-vue
+C:\Users\user_name\code\laravel-inertia-vue-spa> npm install @inertiajs/inertia @inertiajs/inertia-vue --save-dev
 ```
 
 ## Connecting to databases
