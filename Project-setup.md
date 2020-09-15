@@ -22,6 +22,18 @@ C:\Users\user_name\code\laravel-inertia-vue-spa> npm install
 C:\Users\user_name\code\laravel-inertia-vue-spa> npm run dev
 ```
 
+- Check the `package.json` file and see if `vue` is installed, if not:
+
+```console
+C:\Users\user_name\code\laravel-inertia-vue-spa> npm install vue --save-dev
+```
+
+- Install the Inertia client-side adapters using NPM:
+
+```console
+C:\Users\user_name\code\laravel-inertia-vue-spa> npm install @inertiajs/inertia @inertiajs/inertia-vue
+```
+
 ## Connecting to databases
 A `homestead database` is configured for both MySQL and PostgreSQL out of the box. To connect to your MySQL or PostgreSQL database from your host machine's database client, you should connect to `127.0.0.1` and port `33060` (MySQL) or `54320` (PostgreSQL). The username and password for both databases is `homestead / secret`.
 
