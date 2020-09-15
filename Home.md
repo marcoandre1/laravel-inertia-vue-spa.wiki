@@ -1,6 +1,6 @@
 # Welcome to the laravel-inertia-vue-spa wiki!
 
-Here I will explain how to build a simple API for meeting purposes with Laravel 7 on windows 10 using Homestead. This project is _based_ on the pluralsight course **RESTful web services with PHP and Laravel** by _Maximilian Schwarzmüller_.
+Here I will explain how to build a simple web application with Laravel 8 on windows 10 using Homestead. This project implements laravel, inertia and vue **without** _jetstream_. [Jetstream](https://jetstream.laravel.com/1.x/introduction.html) seems a good implementation if you need to manage security in your application. But I find it hard to adapt if you only need a simple application wihtout the **security** part.
 
 ## Index
 1. [Setup the project](https://github.com/marcoandre1/meeting-API/wiki/Setup-process)
