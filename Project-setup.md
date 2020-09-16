@@ -62,7 +62,7 @@ C:\Users\user_name\code\laravel-inertia-vue-spa> vagrant up
 
 - Your application is now available at `http://homestead.test`! However, what you see is the `blade` app. We need to setup [Inertia](https://inertiajs.com/) to use [Vue](https://vuejs.org/).
 
-## Setup inertia
+## Inertia setup
 
 - Rename `welcome.blade.php` to `app.blade.php`. If refactor doesn't work, try `php artisan view:clear`, to clear the `storage/framework/views` folder.
 
