@@ -105,10 +105,10 @@ new Vue({
 
 ```vue
 <template>
-    <layout title="Welcome">
+    <div title="Welcome">
         <h1>Welcome</h1>
         <p>{{ home.title }}</p>
-    </layout>
+    </div>
 </template>
 
 <script>
