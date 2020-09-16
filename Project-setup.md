@@ -1,3 +1,5 @@
+## Laravel setup
+
 - The first step is to install correctly Laravel on your computer. I will be using [Laravel homestead](https://laravel.com/docs/8.x/homestead). If you have any question or something is missing, you should always refer to the [Laravel documentation](https://laravel.com/docs/8.x).
 
 - As of September 2020, you should install [virtual box](https://www.virtualbox.org/wiki/Downloads) and [vagrant](https://www.vagrantup.com/downloads.html).
