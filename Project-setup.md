@@ -64,7 +64,7 @@ C:\Users\user_name\code\laravel-inertia-vue-spa> vagrant up
 
 - Rename `welcome.blade.php` to `app.blade.php`. If refactor doesn't work, try `php artisan view:clear`, to clear the `storage/framework/views` folder.
 
-- Add the **link** and **script** tag from [inertia](https://inertiajs.com/server-side-setup)
+- Add the **link** and **script** tag from [inertia](https://inertiajs.com/server-side-setup) to the `app.blade.php` file:
 
 ```php
 <!DOCTYPE html>
@@ -81,7 +81,7 @@ C:\Users\user_name\code\laravel-inertia-vue-spa> vagrant up
 </html>
 ```
 
-- Update the `resources/app.js` file to boot the Inertia app:
+- Update the `resources/js/app.js` file to boot the Inertia app:
 
 ```js
 import { InertiaApp } from '@inertiajs/inertia-vue'
