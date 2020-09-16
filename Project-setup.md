@@ -233,4 +233,15 @@ class AppServiceProvider extends ServiceProvider
 
 - If you go to `homestead.test` and refresh, you should see that we are now provisioning the `version` parameter in the `Inertia` component.
 
+- Asset refreshing in Inertia works on the assumption that a hard page visit will trigger your assets to reload. However, Inertia doesn't actually do anything to force this. Typically this is done with some form of cache busting. For example, appending a version query parameter to the end of your asset URLs.
+
+- If you're using Laravel Mix, you can do this automatically by enabling [versioning](https://laravel.com/docs/8.x/mix#versioning-and-cache-busting) in your `webpack.mix.js` file.
+
+- Add the `version` method to your `webpack.mix.js` file:
+
+```js
+mix.js('resources/js/app.js', 'public/js')
+    .version();
+```
+
 
