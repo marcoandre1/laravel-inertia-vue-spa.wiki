@@ -159,13 +159,48 @@ new Vue({
 
 - With [Inertia](https://inertiajs.com/pages), each page in your application has its own controller and corresponding JavaScript component. This allows you to retrieve just the data necessary for that page, no API required.
 
-
-
-If you need to execute additional steps, it's better to `ssh` in the machine:
+- You may generate the `HomeController` with the `make:controller` Artisan command:
 
 ```console
-C:\Users\user_name\code\laravel-inertia-vue-spa> vagrant ssh
-vagrant@meeting-api:~$ cd code
-vagrant@meeting-api:~/code$ php artisan migrate
+vagrant@meeting-api:~/code$ php artisan make:controller HomeController
 ```
+
+- Add the `index` function:
+
+```php
+<?php
+
+namespace App\Http\Controllers;
+
+use Inertia\Inertia;
+
+class HomeController extends Controller
+{
+    public function index()
+    {
+        $home = [
+            'title' => 'Hello and welcome to your first Inertia app!'
+        ];
+
+        return Inertia::render('Home', [
+            'home' => $home
+        ]);
+    }
+}
+```
+
+- Finally, update the `routes/web.php` file to include the route:
+
+```php
+<?php
+
+use Illuminate\Support\Facades\Route;
+use \App\Http\Controllers\HomeController;
+
+Route::get('/', [HomeController::class, 'index']);
+```
+
+- If you want to learn more about `controllers`, see the [controllers documentation](https://laravel.com/docs/8.x/controllers).
+
+- Navi `http://homestead.test`!
 
