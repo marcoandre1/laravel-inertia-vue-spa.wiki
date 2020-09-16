@@ -60,6 +60,51 @@ C:\Users\user_name\code\laravel-inertia-vue-spa> vagrant up
 
 - Your application is now available at `http://homestead.test`!
 
+## Setup inertia
+
+- Rename `welcome.blade.php` to `app.blade.php`. If refactor doesn't work, try `php artisan view:clear`, to clear the `storage/framework/views` folder.
+
+- Add the **link** and **script** tag from [inertia](https://inertiajs.com/server-side-setup)
+
+```php
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <link href="{{ mix('/css/app.css') }}" rel="stylesheet" />
+    <script src="{{ mix('/js/app.js') }}" defer></script>
+  </head>
+  <body>
+    @inertia
+  </body>
+</html>
+```
+
+- Update the `resources/app.js` file to boot the Inertia app:
+
+```js
+import { InertiaApp } from '@inertiajs/inertia-vue'
+import Vue from 'vue'
+
+Vue.use(InertiaApp)
+
+const app = document.getElementById('app')
+
+new Vue({
+  render: h => h(InertiaApp, {
+    props: {
+      initialPage: JSON.parse(app.dataset.page),
+      resolveComponent: name => require(`./Pages/${name}`).default,
+    },
+  }),
+}).$mount(app)
+```
+
+
+
+
+
 If you need to execute additional steps, it's better to `ssh` in the machine:
 
 ```console
