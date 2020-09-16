@@ -50,7 +50,7 @@ class AboutController extends Controller
     public function index()
     {
         $about = [
-            'content' => 'Welcome to <br/> Arrow GTP'
+            'content' => 'Welcome to the about page! <br/> We are using a <i>v-html</i> tag to render html.'
         ];
 
         return Inertia::render('About', [
@@ -63,6 +63,13 @@ class AboutController extends Controller
 Finally, add the routes in the `routes/web.php` file:
 
 ```php
+<?php
 
+use Illuminate\Support\Facades\Route;
+use \App\Http\Controllers\HomeController;
+use \App\Http\Controllers\AboutController;
+
+Route::get('/', [HomeController::class, 'index']);
+Route::get('/about', [AboutController::class, 'index']);
 ```
 
