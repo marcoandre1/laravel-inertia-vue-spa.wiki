@@ -58,7 +58,7 @@ DB_PASSWORD=secret
 C:\Users\user_name\code\laravel-inertia-vue-spa> vagrant up
 ```
 
-- Your application is now available at `http://homestead.test`!
+- Your application is now available at `http://homestead.test`! However, what you see is the `blade` app. We need to setup [Inertia](https://inertiajs.com/) to use [Vue](https://vuejs.org/).
 
 ## Setup inertia
 
@@ -162,7 +162,7 @@ new Vue({
 - You may generate the `HomeController` with the `make:controller` Artisan command:
 
 ```console
-vagrant@meeting-api:~/code$ php artisan make:controller HomeController
+vagrant@mlaravel-inertia-vue-spa:~/code$ php artisan make:controller HomeController
 ```
 
 - Add the `index` function:
@@ -202,5 +202,5 @@ Route::get('/', [HomeController::class, 'index']);
 
 - If you want to learn more about `controllers`, see the [controllers documentation](https://laravel.com/docs/8.x/controllers).
 
-- Navi `http://homestead.test`!
+- Navigate to `http://homestead.test`! You are now loading a the `Home` component with the `Layout` component!
 
