@@ -204,3 +204,33 @@ Route::get('/', [HomeController::class, 'index']);
 
 - Navigate to `http://homestead.test`! You are now loading a the `Home` component with the `Layout` component!
 
+## Asset versioning
+
+- If you open the [vue-devtools](https://github.com/vuejs/vue-devtools) in your browser, you will notice there is a `version` parameter in the `Inertia` component. This version parameter is used for [asset versioning](https://inertiajs.com/asset-versioning).
+
+- To enable automatic asset refreshing, you simply need to tell Inertia what the current version of your assets is. If you're using Laravel Mix, you can use the `mix-manifest.json` for this.
+
+- Update the `app/Providers/AppServiceProvider.php` file to enable automatic asset refreshing:
+
+```php
+<?php
+
+namespace App\Providers;
+
+use Illuminate\Support\ServiceProvider;
+use Inertia\Inertia;
+
+class AppServiceProvider extends ServiceProvider
+{
+    public function boot()
+    {
+        Inertia::version(function () {
+            return md5_file(public_path('mix-manifest.json'));
+        });
+    }
+}
+```
+
+- If you go to `homestead.test` and refresh, you should see that we are now provisioning the `version` parameter in the `Inertia` component.
+
+
