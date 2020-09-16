@@ -101,7 +101,63 @@ new Vue({
 }).$mount(app)
 ```
 
+- Add the `Home` page as a `vue` component in `resources/js/Pages/Home.vue`:
 
+```vue
+<template>
+    <layout title="Welcome">
+        <h1>Welcome</h1>
+        <p>{{ home.title }}</p>
+    </layout>
+</template>
+
+<script>
+    import Layout from './Layout'
+
+    export default {
+        layout: Layout,
+
+        props: {
+            home: Object,
+        },
+    }
+</script>
+```
+
+- Add the `Layout` as a `vue` component at `resources/js/Pages/Layout.vue`:
+
+```vue
+<template>
+    <main>
+        <header>
+            <inertia-link href="/">Home</inertia-link>
+            <inertia-link href="/about">About</inertia-link>
+            <inertia-link href="/contact">Contact</inertia-link>
+        </header>
+        <article>
+            <slot />
+        </article>
+    </main>
+</template>
+
+<script>
+    export default {
+        props: {
+            title: String,
+        },
+        watch: {
+            title: {
+                immediate: true,
+                handler(title) {
+                    document.title = title
+                },
+            },
+        },
+    }
+</script>
+```
+
+- With [Inertia](https://inertiajs.com/pages), each page in your application has its own controller and corresponding JavaScript component. This allows you to retrieve just the data necessary for that page, no API required.
 
 
 
