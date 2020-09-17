@@ -117,7 +117,7 @@ Route::get('/about', [AboutController::class, 'index']);
 vagrant@laravel-inertia-vue-spa:~/code$ php artisan make:model Contact -c -m
 ```
 
-- Update the content of the `app/Http/Controllers/AboutController`:
+- Update the content of the `app/Http/Controllers/ContactController`:
 
 ```php
 <?php
