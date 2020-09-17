@@ -8,6 +8,9 @@ Here I will explain how to build a simple web application with Laravel 8 on wind
    * [Connecting to databases](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Project-setup#connecting-to-databases)
    * [Inertia setup](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Project-setup#inertia-setup)
    * [Asset versioning](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Project-setup#asset-versioning)
+2. [Add pages](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Add-pages)
+   * [About page](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Add-pages#about-page)
+   * [Contact page](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Add-pages#contact-page)
 
 ### PhpStorm (optional)
 Before you start working with Laravel, make sure that either the Laravel (free) or Laravel Idea (paid) plugins are installed and enabled. Both plugins additionally require installing the Laravel IDE helper tool. For more info, see [Laravel - Help | PhpStorm](https://www.jetbrains.com/help/phpstorm/laravel.html).
