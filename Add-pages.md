@@ -84,16 +84,16 @@ Route::get('/about', [AboutController::class, 'index']);
         <h1>Contact</h1>
         <div>
             <div>
-                <label class="label" for="name">first name</label>
+                <label class="label" for="name">Name</label>
                 <input class="input" id="name" />
             </div>
             <div>
-                <label class="label" for="email">last name</label>
+                <label class="label" for="email">Email</label>
                 <input class="input" id="email" />
             </div>
             <div>
-                <label class="label" for="content">description</label>
-                <textarea class="input" id="content" type="text" />
+                <label class="label" for="description">Description</label>
+                <textarea class="input" id="description" type="text" />
             </div>
             <button>
                 <span>Send</span>
