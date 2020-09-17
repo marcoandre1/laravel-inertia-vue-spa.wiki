@@ -74,4 +74,80 @@ Route::get('/about', [AboutController::class, 'index']);
 
 ## Add the contact page
 
+- Add the `Contact` component under `resources/js/Pages`.
 
+- Paste the content of the `Contact` page:
+
+```vue
+<template>
+    <div>
+        <h1>Contact</h1>
+        <div>
+            <div>
+                <label class="label" for="name">first name</label>
+                <input class="input" id="name" />
+            </div>
+            <div>
+                <label class="label" for="email">last name</label>
+                <input class="input" id="email" />
+            </div>
+            <div>
+                <label class="label" for="content">description</label>
+                <textarea class="input" id="content" type="text" />
+            </div>
+            <button>
+                <span>Send</span>
+            </button>
+        </div>
+    </div>
+</template>
+
+<script>
+    import Layout from './Layout'
+
+    export default {
+        layout: Layout,
+    }
+</script>
+```
+
+- Now let's create the model, controller and migration file for `Contact`:
+
+```console
+vagrant@laravel-inertia-vue-spa:~/code$ php artisan make:model Contact -c -m
+```
+
+- Update the content of the `app/Http/Controllers/AboutController`:
+
+```php
+<?php
+
+namespace App\Http\Controllers;
+
+use Inertia\Inertia;
+
+class ContactController extends Controller
+{
+    public function index()
+    {
+        return Inertia::render('Contact');
+    }
+}
+```
+
+Finally, update the `routes/web.php` file:
+
+```php
+<?php
+
+use Illuminate\Support\Facades\Route;
+use \App\Http\Controllers\HomeController;
+use \App\Http\Controllers\AboutController;
+use \App\Http\Controllers\ContactController;
+
+Route::get('/', [HomeController::class, 'index']);
+Route::get('/about', [AboutController::class, 'index']);
+Route::get('/contact', [ContactController::class, 'index']);
+```
+
+> Don't forget to run `npm run dev`!
