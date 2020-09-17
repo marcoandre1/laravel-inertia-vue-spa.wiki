@@ -1,4 +1,4 @@
-## Add the about
+## About page
 
 - If you navigate to the **About** and **Contact** pages, you will notice that you get a `404 | NOT FOUND` message.
 
@@ -72,7 +72,7 @@ Route::get('/', [HomeController::class, 'index']);
 Route::get('/about', [AboutController::class, 'index']);
 ```
 
-## Add the contact page
+## Contact page
 
 - Add the `Contact` component under `resources/js/Pages`.
 
