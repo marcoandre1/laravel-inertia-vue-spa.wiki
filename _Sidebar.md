@@ -1,0 +1,10 @@
+### [Home](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki)
+
+1. [Project setup](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Project-setup)
+   * [Laravel setup](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Project-setup#laravel-setup)
+   * [Connecting to databases](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Project-setup#connecting-to-databases)
+   * [Inertia setup](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Project-setup#inertia-setup)
+   * [Asset versioning](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Project-setup#asset-versioning)
+2. [Add pages](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Add-pages)
+   * [About page](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Add-pages#about-page)
+   * [Contact page](https://github.com/marcoandre1/laravel-inertia-vue-spa/wiki/Add-pages#contact-page)
