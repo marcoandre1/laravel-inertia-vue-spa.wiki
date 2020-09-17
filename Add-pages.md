@@ -1,10 +1,10 @@
-## Add the about and contact pages
+## Add the about
 
 - If you navigate to the **About** and **Contact** pages, you will notice that you get a `404 | NOT FOUND` message.
 
-- By now, it should be a straightforward process to add the **About** and **Contact** pages. You are free to skip to the next section if you don't need a step by step tutorial on how to add the **About** and **Contact** pages.
+- By now, it should be a straightforward process to add the **About** and **Contact** pages. Here is what you should do.
 
-- First, let's add the `About` and the `Contact` component under `resources/js/Pages`.
+- First, let's add the `About` component under `resources/js/Pages`.
 
 - Paste the content of the `About` page:
 
@@ -29,11 +29,10 @@
 </script>
 ```
 
-- Now let's create the `AboutController` and the `ContactController`:
+- Now let's create the `AboutController`:
 
 ```console
 vagrant@laravel-inertia-vue-spa:~/code$ php artisan make:controller AboutController
-vagrant@laravel-inertia-vue-spa:~/code$ php artisan make:controller ContactController
 ```
 
 - Update the content of the `app/Http/Controllers/AboutController`:
@@ -60,7 +59,7 @@ class AboutController extends Controller
 }
 ```
 
-Finally, add the routes in the `routes/web.php` file:
+Finally, update the `routes/web.php` file:
 
 ```php
 <?php
@@ -72,4 +71,7 @@ use \App\Http\Controllers\AboutController;
 Route::get('/', [HomeController::class, 'index']);
 Route::get('/about', [AboutController::class, 'index']);
 ```
+
+## Add the contact page
+
 
